@@ -24,3 +24,5 @@ Most days, I’m designing workflows, orchestrating compute, and shaping quiet i
 
 <sub>currently building quiet things — <a href="https://www.producthunt.com/products/visionboardit?utm_source=twitter&utm_medium=social">visionboardit</a></sub>
 
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=kriyanshii&theme=0)](https://git-wrapped.com/profiles/kriyanshii)
